@@ -1,5 +1,7 @@
 # AI-Powered Investor Intelligence Platform
 
+![Investor intelligence dashboard showing financial metrics, company insights and the AI analyst chat](docs/images/dashboard.png)
+
 Ask questions about a company's annual report and compare financial metrics across companies. The app retrieves report passages for financial Q&A and saves extracted figures to PostgreSQL for the dashboard. The included examples use the FY2024 reports from Apple, Microsoft and Tesla.
 
 **Try a question:** “Why did Apple's Mac net sales increase in FY2024?” The [worked example](#example-answer-and-source) pairs an answer with the exact report passage. The current chat API returns answer text. A source filename is stored with each indexed passage, but the API does not yet expose citations to the reader.
