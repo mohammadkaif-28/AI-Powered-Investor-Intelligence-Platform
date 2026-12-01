@@ -1,0 +1,325 @@
+{
+  "description": "New reference set for repeat evaluations. Historical review questions and model outputs are not available in this repository.",
+  "questions": [
+    {
+      "id": "apple-01",
+      "company": "Apple",
+      "year": 2024,
+      "question": "What were Apple's total net sales in FY2024?",
+      "expected_answer": "USD 391,035 million.",
+      "source": "data/markdown/2024_Apple.md#L357-L366"
+    },
+    {
+      "id": "apple-02",
+      "company": "Apple",
+      "year": 2024,
+      "question": "How much Services revenue did Apple report for FY2024?",
+      "expected_answer": "USD 96,169 million.",
+      "source": "data/markdown/2024_Apple.md#L357-L365"
+    },
+    {
+      "id": "apple-03",
+      "company": "Apple",
+      "year": 2024,
+      "question": "By what percentage did Services net sales grow year over year?",
+      "expected_answer": "13%.",
+      "source": "data/markdown/2024_Apple.md#L357-L365"
+    },
+    {
+      "id": "apple-04",
+      "company": "Apple",
+      "year": 2024,
+      "question": "What were FY2024 Mac net sales?",
+      "expected_answer": "USD 29,984 million.",
+      "source": "data/markdown/2024_Apple.md#L357-L362"
+    },
+    {
+      "id": "apple-05",
+      "company": "Apple",
+      "year": 2024,
+      "question": "What were FY2024 iPad net sales?",
+      "expected_answer": "USD 26,694 million.",
+      "source": "data/markdown/2024_Apple.md#L357-L363"
+    },
+    {
+      "id": "apple-06",
+      "company": "Apple",
+      "year": 2024,
+      "question": "How did net sales of Wearables, Home and Accessories change year over year?",
+      "expected_answer": "They fell 7%.",
+      "source": "data/markdown/2024_Apple.md#L357-L364"
+    },
+    {
+      "id": "apple-07",
+      "company": "Apple",
+      "year": 2024,
+      "question": "What total gross margin percentage did Apple report for FY2024?",
+      "expected_answer": "46.2%.",
+      "source": "data/markdown/2024_Apple.md#L400-L409"
+    },
+    {
+      "id": "apple-08",
+      "company": "Apple",
+      "year": 2024,
+      "question": "What was the FY2024 Services gross margin percentage?",
+      "expected_answer": "73.9%.",
+      "source": "data/markdown/2024_Apple.md#L400-L408"
+    },
+    {
+      "id": "apple-09",
+      "company": "Apple",
+      "year": 2024,
+      "question": "What primarily drove the increase in Americas net sales?",
+      "expected_answer": "Higher Services net sales.",
+      "source": "data/markdown/2024_Apple.md#L333-L335"
+    },
+    {
+      "id": "apple-10",
+      "company": "Apple",
+      "year": 2024,
+      "question": "Which two categories primarily drove higher net sales in Europe?",
+      "expected_answer": "Services and iPhone.",
+      "source": "data/markdown/2024_Apple.md#L337-L339"
+    },
+    {
+      "id": "apple-11",
+      "company": "Apple",
+      "year": 2024,
+      "question": "Which products primarily accounted for lower sales in Greater China?",
+      "expected_answer": "iPhone and iPad.",
+      "source": "data/markdown/2024_Apple.md#L341-L343"
+    },
+    {
+      "id": "apple-12",
+      "company": "Apple",
+      "year": 2024,
+      "question": "How did the yen affect Apple's year-over-year net sales in Japan?",
+      "expected_answer": "The weaker yen had an unfavorable effect.",
+      "source": "data/markdown/2024_Apple.md#L345-L347"
+    },
+    {
+      "id": "apple-13",
+      "company": "Apple",
+      "year": 2024,
+      "question": "Why did Mac net sales increase in FY2024?",
+      "expected_answer": "Laptop net sales increased.",
+      "source": "data/markdown/2024_Apple.md#L376-L378"
+    },
+    {
+      "id": "apple-14",
+      "company": "Apple",
+      "year": 2024,
+      "question": "What raised Products gross margin, and what partially offset the gain?",
+      "expected_answer": "Cost savings raised margin. A different product mix and weaker foreign currencies partially offset the gain.",
+      "source": "data/markdown/2024_Apple.md#L413-L415"
+    },
+    {
+      "id": "microsoft-01",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "What was Microsoft's FY2024 revenue?",
+      "expected_answer": "USD 245,122 million.",
+      "source": "data/markdown/2024_Microsoft.md#L304-L305"
+    },
+    {
+      "id": "microsoft-02",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "What gross margin did Microsoft report in dollars?",
+      "expected_answer": "USD 171,008 million.",
+      "source": "data/markdown/2024_Microsoft.md#L304-L306"
+    },
+    {
+      "id": "microsoft-03",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "How much GAAP operating income did Microsoft earn?",
+      "expected_answer": "USD 109,433 million.",
+      "source": "data/markdown/2024_Microsoft.md#L304-L307"
+    },
+    {
+      "id": "microsoft-04",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "What was Microsoft's GAAP net income?",
+      "expected_answer": "USD 88,136 million.",
+      "source": "data/markdown/2024_Microsoft.md#L304-L308"
+    },
+    {
+      "id": "microsoft-05",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "What were GAAP diluted earnings per share?",
+      "expected_answer": "USD 11.80 per share.",
+      "source": "data/markdown/2024_Microsoft.md#L304-L309"
+    },
+    {
+      "id": "microsoft-06",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "By what percentage did GAAP operating income grow year over year?",
+      "expected_answer": "24%.",
+      "source": "data/markdown/2024_Microsoft.md#L304-L307"
+    },
+    {
+      "id": "microsoft-07",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "Which business drove revenue growth in Intelligent Cloud?",
+      "expected_answer": "Azure.",
+      "source": "data/markdown/2024_Microsoft.md#L319-L321"
+    },
+    {
+      "id": "microsoft-08",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "What drove revenue growth in Productivity and Business Processes?",
+      "expected_answer": "Office 365 Commercial.",
+      "source": "data/markdown/2024_Microsoft.md#L319-L321"
+    },
+    {
+      "id": "microsoft-09",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "What drove revenue growth in More Personal Computing?",
+      "expected_answer": "Gaming.",
+      "source": "data/markdown/2024_Microsoft.md#L319-L321"
+    },
+    {
+      "id": "microsoft-10",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "What partially offset the increase in cost of revenue from Microsoft Cloud and Gaming?",
+      "expected_answer": "A decline in Devices.",
+      "source": "data/markdown/2024_Microsoft.md#L319-L323"
+    },
+    {
+      "id": "microsoft-11",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "Which segment drove the two-point gross margin percentage improvement after excluding the accounting estimate change?",
+      "expected_answer": "More Personal Computing.",
+      "source": "data/markdown/2024_Microsoft.md#L327-L329"
+    },
+    {
+      "id": "microsoft-12",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "What was Microsoft's cloud gross margin percentage in FY2024?",
+      "expected_answer": "71%.",
+      "source": "data/markdown/2024_Microsoft.md#L331"
+    },
+    {
+      "id": "microsoft-13",
+      "company": "Microsoft",
+      "year": 2024,
+      "question": "Which acquisition contributed seven points of operating expense growth?",
+      "expected_answer": "Activision Blizzard.",
+      "source": "data/markdown/2024_Microsoft.md#L333"
+    },
+    {
+      "id": "tesla-01",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "What was Tesla's total FY2024 revenue?",
+      "expected_answer": "USD 97,690 million.",
+      "source": "data/markdown/2024_Tesla.md#L129-L139"
+    },
+    {
+      "id": "tesla-02",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "What was FY2024 automotive sales revenue, excluding leasing and regulatory credits?",
+      "expected_answer": "USD 72,480 million.",
+      "source": "data/markdown/2024_Tesla.md#L129-L132"
+    },
+    {
+      "id": "tesla-03",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "What was total automotive revenue, including leasing and regulatory credits?",
+      "expected_answer": "USD 77,070 million.",
+      "source": "data/markdown/2024_Tesla.md#L129-L135"
+    },
+    {
+      "id": "tesla-04",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "How much revenue came from automotive regulatory credits?",
+      "expected_answer": "USD 2,763 million.",
+      "source": "data/markdown/2024_Tesla.md#L129-L133"
+    },
+    {
+      "id": "tesla-05",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "What were energy generation and storage segment revenues?",
+      "expected_answer": "USD 10,086 million.",
+      "source": "data/markdown/2024_Tesla.md#L129-L138"
+    },
+    {
+      "id": "tesla-06",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "How much did energy generation and storage segment revenue grow year over year in percentage terms?",
+      "expected_answer": "67%.",
+      "source": "data/markdown/2024_Tesla.md#L129-L138"
+    },
+    {
+      "id": "tesla-07",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "What was FY2024 services and other revenue?",
+      "expected_answer": "USD 10,534 million.",
+      "source": "data/markdown/2024_Tesla.md#L129-L136"
+    },
+    {
+      "id": "tesla-08",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "How much net cash did operating activities provide in FY2024?",
+      "expected_answer": "USD 14,923 million.",
+      "source": "data/markdown/2024_Tesla.md#L316-L319"
+    },
+    {
+      "id": "tesla-09",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "What was the primary driver of lower automotive sales revenue?",
+      "expected_answer": "A lower average vehicle selling price, reflecting price cuts, financing incentives and sales mix.",
+      "source": "data/markdown/2024_Tesla.md#L153-L155"
+    },
+    {
+      "id": "tesla-10",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "Which region drove higher demand for Tesla's regulatory credits?",
+      "expected_answer": "North America.",
+      "source": "data/markdown/2024_Tesla.md#L159"
+    },
+    {
+      "id": "tesla-11",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "Why did automotive leasing revenue fall?",
+      "expected_answer": "Fewer direct sales-type leasing deliveries as Tesla shifted toward commercial banking partners, and fewer lease buyouts.",
+      "source": "data/markdown/2024_Tesla.md#L161"
+    },
+    {
+      "id": "tesla-12",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "Which expense category had the largest named increase in the explanation of higher SG&A?",
+      "expected_answer": "Facilities-related expenses, up USD 171 million.",
+      "source": "data/markdown/2024_Tesla.md#L229-L231"
+    },
+    {
+      "id": "tesla-13",
+      "company": "Tesla",
+      "year": 2024,
+      "question": "What employee termination expense did Tesla recognize in its second-quarter restructuring?",
+      "expected_answer": "USD 583 million.",
+      "source": "data/markdown/2024_Tesla.md#L242"
+    }
+  ]
+}
